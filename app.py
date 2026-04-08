@@ -1,6 +1,6 @@
 import streamlit as st
 import torch
-from model import GPTLanguageModel # Ensure your model class is importable
+from gpt import GPTLanguageModel # Ensure your model class is importable
 
 st.set_page_config(page_title="My Mini-GPT", page_icon="🤖")
 
